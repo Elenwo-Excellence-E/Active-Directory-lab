@@ -8,7 +8,7 @@
 | Category | Account access |
 | Priority | Medium |
 | Status | Resolved |
-| Time spent | [] minutes |
+| Time spent | [15] minutes |
 
 ## Summary
 
